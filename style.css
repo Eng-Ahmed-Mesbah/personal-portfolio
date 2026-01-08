@@ -1,0 +1,333 @@
+/* ========================================
+   Global Styles & Reset
+   ======================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Cairo', sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f5f5f5;
+}
+
+/* Container للمحتوى */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* ========================================
+   Header Section
+   ======================================== */
+
+header {
+    background-color: #4A90E2;
+    color: white;
+    padding: 20px 0;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.header-text h1 {
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+.job-title {
+    font-size: 16px;
+    font-weight: 300;
+    opacity: 0.9;
+}
+
+/* Navigation Bar */
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    padding: 8px 16px;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+}
+
+/* Hover Effect على الروابط */
+nav a:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+    transform: translateY(-2px);
+}
+
+/* ========================================
+   About Me Section
+   ======================================== */
+
+.about-section {
+    background-color: white;
+    padding: 60px 0;
+}
+
+.about-section h2 {
+    text-align: center;
+    font-size: 36px;
+    color: #4A90E2;
+    margin-bottom: 40px;
+}
+
+.about-content {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+/* الصورة الشخصية */
+.profile-image {
+    flex: 0 0 250px;
+}
+
+.profile-image img {
+    width: 100%;
+    border-radius: 50%;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    transition: transform 0.3s ease;
+}
+
+/* Hover Effect على الصورة */
+.profile-image img:hover {
+    transform: scale(1.05);
+}
+
+.about-text {
+    flex: 1;
+    min-width: 300px;
+}
+
+.about-text p {
+    font-size: 18px;
+    line-height: 1.8;
+    color: #555;
+}
+
+/* ========================================
+   Skills Section
+   ======================================== */
+
+.skills-section {
+    background-color: #f5f5f5;
+    padding: 60px 0;
+}
+
+.skills-section h2 {
+    text-align: center;
+    font-size: 36px;
+    color: #4A90E2;
+    margin-bottom: 40px;
+}
+
+/* Flexbox لتوزيع البطاقات */
+.skills-grid {
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+/* بطاقات المهارات */
+.skill-card {
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    flex: 0 1 250px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+}
+
+.skill-card h3 {
+    font-size: 24px;
+    color: #4A90E2;
+    margin-bottom: 10px;
+}
+
+.skill-card p {
+    font-size: 14px;
+    color: #777;
+}
+
+/* Hover Effect على البطاقات */
+.skill-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* ========================================
+   Contact Section
+   ======================================== */
+
+.contact-section {
+    background-color: white;
+    padding: 60px 0;
+}
+
+.contact-section h2 {
+    text-align: center;
+    font-size: 36px;
+    color: #4A90E2;
+    margin-bottom: 40px;
+}
+
+/* الفورم */
+.contact-form {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 15px;
+    border: 2px solid #ddd;
+    border-radius: 5px;
+    font-family: 'Cairo', sans-serif;
+    font-size: 16px;
+    transition: border-color 0.3s ease;
+}
+
+/* Focus Effect على الـ inputs */
+.form-group input:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: #4A90E2;
+}
+
+/* زر الإرسال */
+.submit-btn {
+    width: 100%;
+    padding: 15px;
+    background-color: #4A90E2;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 18px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+/* Hover Effect على الزر */
+.submit-btn:hover {
+    background-color: #357ABD;
+    transform: scale(1.05);
+}
+
+/* ========================================
+   Footer Section
+   ======================================== */
+
+footer {
+    background-color: #333;
+    color: white;
+    padding: 30px 0;
+}
+
+/* Flexbox للـ Footer */
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.footer-content p {
+    font-size: 14px;
+}
+
+/* روابط السوشيال ميديا */
+.social-links {
+    display: flex;
+    gap: 20px;
+}
+
+.social-links a {
+    color: white;
+    transition: all 0.3s ease;
+}
+
+/* Hover Effect على الأيقونات */
+.social-links a:hover {
+    color: #4A90E2;
+    transform: scale(1.2);
+}
+
+/* ========================================
+   Media Query للموبايل
+   ======================================== */
+
+@media (max-width: 768px) {
+    
+    /* Header */
+    .header-content {
+        flex-direction: column;
+        text-align: center;
+        gap: 20px;
+    }
+    
+    .header-text h1 {
+        font-size: 28px;
+    }
+    
+    nav ul {
+        flex-direction: column;
+        gap: 10px;
+    }
+    
+    /* About Section */
+    .about-content {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .profile-image {
+        flex: 0 0 200px;
+    }
+    
+    /* Skills Section */
+    .skills-grid {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .skill-card {
+        width: 100%;
+        max-width: 400px;
+    }
+    
+    /* Footer */
+    .footer-content {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+}
